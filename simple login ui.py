@@ -1,0 +1,18 @@
+import tkinter as tk
+root = tk.Tk()
+root.title('Username Login')
+root.geometry('300x300')
+l1 = tk.Label(root,text='Username')
+l1.pack()
+en = tk.Entry(root)
+en.pack()
+l2 = tk.Label(root, text = 'Password')
+l2.pack()
+en2 = tk.Entry(root)
+en2.pack()
+def login():
+    print('Username: ',en.get())
+    print('Password: ',en2.get())
+bt = tk.Button(root,text='Login',command=login)
+bt.pack()
+root.mainloop()
